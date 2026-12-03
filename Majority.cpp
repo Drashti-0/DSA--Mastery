@@ -2,7 +2,7 @@
 using namespace std;
 
 int main(){
-
+ 
     int majorityElement(vector<int>& nums){
     int freq=0,ans=0;
 
